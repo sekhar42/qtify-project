@@ -1,0 +1,121 @@
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70px; 
+  position: relative;
+  padding: 8px 16px;
+}
+
+
+.wrapper {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: center;
+}
+
+
+.searchBox {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 4px;
+  padding: 6px;
+  box-shadow: 0 2px 0 rgba(0,0,0,0.45), 0 6px 18px rgba(0,0,0,0.35);
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+
+
+
+.search {
+  background: transparent;
+  border-radius: 20px;
+  width: 520px; 
+  height: 48px;
+}
+
+
+.input {
+  color: #000000;
+  font-size: 14px;
+  padding: 12px 18px;
+  background: transparent;
+  border-radius: 20px;
+  outline: none;
+  caret-color: #000000;
+}
+
+
+.search ::placeholder,
+.search input::placeholder {
+  color: rgba(0, 0, 0, 1);
+}
+
+
+.searchButton {
+  position: relative;
+  margin-left: 8px;
+  border: none;
+  outline: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 48px;
+
+  background: #ffffff;
+  cursor: pointer;
+  padding: 0;
+  border-left: 2px solid rgba(0, 0, 0, 0.6);
+}
+
+
+.searchIcon {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+
+.searchIcon path,
+.searchIcon circle,
+.searchIcon rect {
+  fill: #0b0b0b;
+  stroke: none;
+}
+
+
+.listElement {
+  padding: 12px 14px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.albumTitle {
+  font-size: 15px;
+  margin: 0;
+  color: #000000;
+}
+
+.albumArtists {
+  margin: 2px 0 0 0;
+  font-size: 12px;
+  color: rgba(255,255,255,0.65);
+}
+
+
+@media (max-width: 600px) {
+  .search {
+    width: 80vw;
+  }
+  .searchButton {
+    width: 48px;
+    height: 44px;
+  }
+}
